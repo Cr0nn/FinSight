@@ -16,11 +16,11 @@ from fastapi import FastAPI
 import uvicorn
 
 
-CHROMA_DIR = "d:/Diplom/finance_rag/data/chroma_db"
-LOG_FILE_PATH = "d:/Diplom/finance_rag/data/experiments_log.csv"
+CHROMA_DIR = "data/chroma_db"
 
 
-GGUF_MODEL_PATH = "D:/Diplom/finance_rag/models/Qwen2.5-14B-Instruct-Q4_K_M.gguf"
+
+GGUF_MODEL_PATH = "models/Qwen2.5-14B-Instruct-Q4_K_M.gguf"
 MODEL_ID = "Qwen2.5-14B-Instruct-GGUF (Q4_K_M)"
 
 
